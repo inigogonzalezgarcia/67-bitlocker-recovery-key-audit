@@ -1,0 +1,21 @@
+{
+  "organisation": "Fabrikam Engineering",
+  "review": "2026-11-30 09:00:00",
+  "days": 30,
+  "required_method": "XtsAes256",
+  "stale_days": 14,
+  "max_keys": 4,
+  "rotate_days": 7,
+  "repeat_reads": 3,
+  "model_devices": 4,
+  "model_share": 5,
+  "burst_reads": 5,
+  "score_amber": 97,
+  "score_red": 90,
+  "previous_score": 81.6,
+  "owners": {
+    "endpoint": "Laura Peña (Endpoint engineering)",
+    "security": "Daniel Ortega (Security)",
+    "servicedesk": "Sofía Marín (Service desk lead)"
+  }
+}

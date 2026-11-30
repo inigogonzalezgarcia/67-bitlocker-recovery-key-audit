@@ -1,0 +1,419 @@
+Device,DeviceId,JoinType,User,Site,Model,Ownership,OS,LastSync,Encrypted
+MAD-L0001,445044ba-6a50-a783-77b7-1249f8db217c,Microsoft Entra joined,marta.sanchez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 02:00:00,true
+MAD-L0002,2d40db9b-aa57-d4e1-0a2c-763da4d00270,Microsoft Entra joined,hugo.sanz@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 20:00:00,true
+MAD-L0003,7dbf5175-1873-e214-aec7-9e7e1f7e144b,Microsoft Entra joined,luis.navarro@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 17:00:00,true
+MAD-L0004,86cee0a1-a661-e740-65ca-18f003414ce2,Microsoft Entra joined,raul.molina@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 12:00:00,true
+MAD-L0005,c3a29e4f-71bf-ab4a-f80f-229fb39e5b77,Microsoft Entra joined,elena.serrano@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 03:00:00,true
+MAD-L0006,5ba74fa3-e162-1ec7-0a74-976ed029824f,Microsoft Entra joined,beatriz.medina@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 12:00:00,true
+MAD-L0007,597e2452-7131-08be-db22-8b6e987b1a25,Microsoft Entra joined,diego.rubio@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 02:00:00,true
+MAD-L0008,3d63b84d-9ba0-35c6-2a00-bfb6df516e5a,Microsoft Entra joined,ana.romero@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 00:00:00,true
+MAD-L0009,7fa9bcf8-932b-07a7-cc68-165ddf402cf8,Microsoft Entra joined,marta.molina@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 15:00:00,true
+MAD-L0010,f36f1eeb-a2c0-794e-b142-edd3058b7e99,Microsoft Entra joined,ruben.torres@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 02:00:00,true
+MAD-L0011,f609819b-4abb-7bde-101e-8106621cb4f2,Microsoft Entra joined,ivan.rubio@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 00:00:00,true
+MAD-L0012,809d6cb9-2447-5fe0-f331-3aafd6a31875,Microsoft Entra joined,paula.lozano@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-10-20 07:00:00,true
+MAD-L0013,4dcd023b-cea6-4780-7b50-91b318b74273,Microsoft Entra joined,oscar.castro@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 17:00:00,true
+MAD-L0014,bba935de-ce84-82d6-851b-7736ae255e5f,Microsoft Entra joined,rosa.ortiz@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 10:00:00,true
+MAD-L0015,3f29f1dd-ac8a-a4b3-80df-703c130bb7e0,Microsoft Entra joined,luis.iglesias@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 22:00:00,true
+MAD-L0016,aa5de8bf-4923-74b4-c509-d3f0e0a46cb9,Microsoft Entra joined,pablo.romero@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 02:00:00,true
+MAD-L0017,a4e88c35-b566-a72c-0454-c0ea8b56a035,Microsoft Entra joined,alvaro.lopez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 22:00:00,true
+MAD-L0018,0ee2dbbc-4de1-d5a8-c292-8270fece16f8,Microsoft Entra joined,carmen.cano@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 04:00:00,true
+MAD-L0019,80b6064f-f549-5eb9-75d3-892fd08cdfc6,Microsoft Entra joined,jorge.romero@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 12:00:00,true
+MAD-L0020,ce0391a5-d26d-705e-9fd5-faaeafa9310c,Microsoft Entra joined,elena.sanchez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-30 00:00:00,true
+MAD-L0021,9cdf6857-5a9e-fa9c-0f4d-6f15a7c636c1,Microsoft Entra joined,tomas.serrano@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 07:00:00,true
+MAD-L0022,184f2ad0-d9d9-6d66-199b-44127ad72185,Microsoft Entra joined,oscar.prieto@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-30 04:00:00,true
+MAD-L0023,f017200c-07a0-2285-4ef0-5da29afbee0f,Microsoft Entra joined,hugo.ramos@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 17:00:00,true
+MAD-L0024,4ed53e38-af25-bd3a-5493-8a59d502a40b,Microsoft Entra joined,irene.suarez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 20:00:00,true
+MAD-L0025,2d753bb1-076b-d928-6599-7d323cd4153f,Microsoft Entra joined,ivan.rubio@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 16:00:00,true
+MAD-L0026,1228a507-860b-cc40-b74e-c4f32815d38e,Microsoft Entra joined,ruben.garcia@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 12:00:00,true
+MAD-L0027,c169b5c5-caa6-aa0e-1179-c2597f146b34,Microsoft Entra joined,nuria.ortiz@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 16:00:00,true
+MAD-L0028,a8ef83d3-fa15-b59b-a06a-f578fa47d539,Microsoft Entra joined,raul.lopez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-30 01:00:00,true
+MAD-L0029,33957966-79df-f835-6890-e9355677d41a,Microsoft Entra joined,diego.martin@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 11:00:00,true
+MAD-L0030,8633e323-2058-eef4-9f77-6989d178574d,Microsoft Entra joined,nuria.serrano@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 13:00:00,true
+MAD-L0031,9f004b48-537d-ab6a-19bb-ddd12df46702,Microsoft Entra joined,rosa.suarez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-30 04:00:00,true
+MAD-L0032,2a41158c-686b-9df6-fc49-9ac357ea8e5a,Microsoft Entra joined,ana.garrido@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 12:00:00,true
+MAD-L0033,8a561382-4621-5e9d-e143-d55c6ee29997,Microsoft Entra joined,alvaro.romero@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 03:00:00,true
+MAD-L0034,897bbde2-df32-b5b9-9868-ae8391a7b64e,Microsoft Entra joined,adrian.gil@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 23:00:00,true
+MAD-L0035,5d3cb5a4-8d82-4d9e-5805-eb8ce849e65d,Microsoft Entra joined,ines.prieto@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 19:00:00,true
+MAD-L0036,716ad6b2-0623-2ea8-c53a-a6e3c7836d9d,Microsoft Entra joined,tomas.lopez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 21:00:00,true
+MAD-L0037,8a8c16c4-03b6-9295-0883-010e0209efe4,Microsoft Entra joined,tomas.serrano@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 07:00:00,true
+MAD-L0038,5814da14-43fc-6398-a608-619c96b8a0ce,Microsoft Entra joined,rosa.serrano@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 16:00:00,true
+MAD-L0039,b1acb192-bdc3-5859-6afc-e33b45d7dd58,Microsoft Entra joined,ruben.gil@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 05:00:00,true
+MAD-L0040,361b2639-e99c-2867-5df1-f9fd301ff379,Microsoft Entra joined,adrian.martin@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 19:00:00,true
+MAD-L0041,d30b192e-0ce9-d660-b72b-7ab77443cfd4,Microsoft Entra joined,alvaro.lopez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 10:00:00,true
+MAD-L0042,852deaa3-d8e7-66f1-4158-60d7007a39cb,Microsoft Entra joined,sara.lozano@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 19:00:00,true
+MAD-L0043,1383b980-45ae-3d21-42a9-49f282686859,Microsoft Entra joined,ivan.sanchez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-30 02:00:00,true
+MAD-L0044,1ef75da8-73f9-d96d-da37-a521a7b1061a,Microsoft Entra joined,ivan.sanz@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 21:00:00,true
+MAD-L0045,803b6afc-c3c7-b4d0-4f32-7dc8ec1083f5,Microsoft Entra joined,nuria.dominguez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 15:00:00,true
+MAD-L0046,b07225ef-01d3-609f-0ce8-bc3aff02959a,Microsoft Entra joined,alvaro.torres@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 20:00:00,true
+MAD-L0047,4fb90a38-c75f-e419-0003-7c84383f8b01,Microsoft Entra joined,sara.ramos@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 12:00:00,true
+MAD-L0048,bbbdd563-fe7e-0fb1-0a21-88c81ba4d146,Microsoft Entra joined,lucia.iglesias@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 15:00:00,true
+MAD-L0049,f3575c92-f240-1a83-6745-eb3e35d738f3,Microsoft Entra joined,diego.blanco@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-30 02:00:00,true
+MAD-L0050,a48f2a4e-33f7-3592-152d-224830f08415,Microsoft Entra joined,ana.sanz@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 18:00:00,true
+MAD-L0051,01279db3-1c14-5d29-bbcb-205c147af1a5,Microsoft Entra joined,ana.garcia@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 19:00:00,true
+MAD-L0052,006f04ce-bf6f-c5d5-5d67-ec2c1db3416c,Microsoft Entra joined,adrian.sanchez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 23:00:00,true
+MAD-L0053,0b36bcad-f459-73e5-a3b6-0ffb6018a4b6,Microsoft Entra joined,paula.prieto@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 13:00:00,true
+MAD-L0054,32cc9ce1-a01c-ed30-84ad-a09d9be290c5,Microsoft Entra joined,noelia.rubio@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 22:00:00,true
+MAD-L0055,c2447983-25e6-33d8-38ed-37e46dd6983e,Microsoft Entra joined,sergio.garcia@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-10 15:00:00,true
+MAD-L0056,289ac508-3a06-da6d-7fe7-1696478ea02d,Microsoft Entra joined,marta.medina@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 22:00:00,true
+MAD-L0057,cd901029-4377-446c-4a16-b2d771882a9e,Microsoft Entra joined,miguel.prieto@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 12:00:00,true
+MAD-L0058,88dea3c7-ab52-5d71-6a78-6eb647dcd018,Microsoft Entra joined,oscar.marin@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-30 02:00:00,true
+MAD-L0059,ea41d64c-43c7-ce6a-a299-d855bece3720,Microsoft Entra joined,marta.iglesias@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 16:00:00,true
+MAD-L0060,95641293-ba07-5dca-1926-83b0b84130e2,Microsoft Entra joined,diego.iglesias@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 07:00:00,true
+MAD-L0061,e12f3c0d-d857-d2e1-c0bf-9b66edd91ab3,Microsoft Entra joined,beatriz.dominguez@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 22:00:00,true
+MAD-L0062,5001a4f7-2190-09f6-645c-bac035bc81f9,Microsoft Entra joined,ana.cano@fabrikam.example,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 05:00:00,true
+MAD-L0063,3cfc5413-a978-4193-b0ea-c0f4c5806ab4,Microsoft Entra joined,sara.vazquez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 20:00:00,true
+MAD-L0064,29829568-2e9a-6f5e-5688-59d9a3e48857,Microsoft Entra joined,elena.mendez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-30 07:00:00,true
+MAD-L0065,e672d5ac-6339-60db-69bd-029552ff9267,Microsoft Entra joined,oscar.torres@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 07:00:00,true
+MAD-L0066,7b144887-f46b-e65b-d6f6-d24f1eb359ad,Microsoft Entra joined,raul.cortes@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-30 05:00:00,true
+MAD-L0067,8af39b98-8051-f8d4-584b-cc155540a512,Microsoft Entra joined,elena.lozano@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 11:00:00,true
+MAD-L0068,61e10d14-d3b3-dd61-2aa4-b2185903445b,Microsoft Entra joined,javier.castro@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 20:00:00,true
+MAD-L0069,2a549bd0-3391-130f-b336-ec88a6054309,Microsoft Entra joined,raul.prieto@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 17:00:00,true
+MAD-L0070,afa3f2d4-f173-c90d-33e8-c868042893f0,Microsoft Entra joined,carmen.vazquez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 02:00:00,true
+MAD-L0071,3c1c4dae-506a-547c-a906-207487a7bf13,Microsoft Entra joined,noelia.martin@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 18:00:00,true
+MAD-L0072,e6c5d451-5740-0d96-a3f6-528cff1b15a3,Microsoft Entra joined,ana.torres@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 06:00:00,true
+MAD-L0073,3a4727ca-6d12-df60-290d-51099c30fc79,Microsoft Entra joined,nuria.sanz@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 15:00:00,true
+MAD-L0074,ef2bfa63-5eb7-406a-1006-cce5dbc801ca,Microsoft Entra joined,luis.mendez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 09:00:00,true
+MAD-L0075,487365e4-51c7-b4fb-119f-d59f803712fc,Microsoft Entra joined,diego.cortes@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 20:00:00,true
+MAD-L0076,71c790f0-17a5-d9ec-cbab-ffee0dff7a99,Microsoft Entra joined,luis.garcia@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-30 03:00:00,true
+MAD-L0077,1c7ffc33-f56a-45e1-22b2-f5f13d6a9f2a,Microsoft Entra joined,sergio.gil@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 19:00:00,true
+MAD-L0078,9a47ab6f-2086-659d-40ec-4f3bbf55b3fb,Microsoft Entra joined,ines.serrano@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 20:00:00,true
+MAD-L0079,aa91aaec-552e-0afe-3d57-56660b4ca557,Microsoft Entra joined,clara.gil@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 15:00:00,true
+MAD-L0080,26e14b45-6532-3867-5038-be20919c6e5e,Microsoft Entra joined,alvaro.sanchez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 12:00:00,true
+MAD-L0081,46c2ac6b-6eb8-dd92-57eb-16a2b3b3db96,Microsoft Entra joined,lucia.blanco@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 03:00:00,true
+MAD-L0082,fb263bc4-338f-9099-53a4-701204ee8d2c,Microsoft Entra joined,irene.navarro@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 08:00:00,true
+MAD-L0083,1ae7f332-b52e-9993-c4ab-d52fb369e496,Microsoft Entra joined,carmen.gil@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 21:00:00,true
+MAD-L0084,b0275115-c4e0-3b07-f124-1c160acdf406,Microsoft Entra joined,carmen.iglesias@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 15:00:00,true
+MAD-L0085,ebc8e391-5772-47b2-931b-8ea3d618a63e,Microsoft Entra joined,javier.martin@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 23:00:00,true
+MAD-L0086,e5206fb4-4eca-dbce-3453-37d2baa543e7,Microsoft Entra joined,nuria.lozano@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 09:00:00,true
+MAD-L0087,5d53fb15-b3f1-87db-98f6-a0fc0d668fa8,Microsoft Entra joined,diego.iglesias@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 17:00:00,true
+MAD-L0088,c2b8f70f-8bf0-1f26-7440-b3c3be9c4f0d,Microsoft Entra joined,lucia.gil@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 16:00:00,true
+MAD-L0089,fbff61d7-345b-1efc-0e44-40330a9ff072,Microsoft Entra joined,paula.iglesias@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 16:00:00,true
+MAD-L0090,fd124af6-3bb3-4a90-a0df-fe12d419cacf,Microsoft Entra joined,alba.gil@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 20:00:00,true
+MAD-L0091,1fada106-1edc-5d10-60d4-68d07ea204a5,Microsoft Entra joined,paula.sanz@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-30 05:00:00,true
+MAD-L0092,ccf3dd4f-679b-95c4-beac-9f4d6ca8a809,Microsoft Entra joined,beatriz.dominguez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-30 05:00:00,true
+MAD-L0093,5f835648-fe73-7ed5-cbf3-9a2235e9721b,Microsoft Entra joined,javier.rubio@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 16:00:00,true
+MAD-L0094,ce3ce223-8ab9-1c04-5f09-26eb5442cd10,Microsoft Entra joined,hugo.mendez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 07:00:00,true
+MAD-L0095,ee0b2683-ad43-244a-2b29-d3de044b0731,Microsoft Entra joined,alba.vazquez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 18:00:00,true
+MAD-L0096,df5d6e11-4295-b2e4-1468-85ecd93cb3e1,Microsoft Entra joined,sergio.cortes@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 02:00:00,true
+MAD-L0097,23e8985c-5a1e-0170-abf8-25fc8fd35236,Microsoft Entra joined,carmen.blanco@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-30 04:00:00,true
+MAD-L0098,7d4bdc81-3b4e-c9ea-1d05-0382ae090adc,Microsoft Entra joined,oscar.torres@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 11:00:00,true
+MAD-L0099,751fa497-e550-ab33-db99-2a937db79e85,Microsoft Entra joined,paula.lopez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 06:00:00,true
+MAD-L0100,92499733-d51b-6a25-e1fa-1389fd95e8ab,Microsoft Entra joined,sergio.sanchez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 20:00:00,true
+MAD-L0101,0342f503-effc-08ee-5650-8138e612c350,Microsoft Entra joined,irene.castro@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 18:00:00,true
+MAD-L0102,bfc8eb02-56a4-5c75-61f6-9f722619ca32,Microsoft Entra joined,raul.medina@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 16:00:00,true
+MAD-L0103,64b78951-b3cd-d099-236c-b5aa353b9153,Microsoft Entra joined,carmen.sanchez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 22:00:00,true
+MAD-L0104,5f059d99-d520-89cb-189f-c05aac6110a5,Microsoft Entra joined,tomas.medina@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 15:00:00,true
+MAD-L0105,acbe96fd-5f4a-eb60-954d-4131089b3fa9,Microsoft Entra joined,ines.dominguez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 12:00:00,true
+MAD-L0106,e32780e2-f1c2-8e38-71da-213007cc17cf,Microsoft Entra joined,ivan.lopez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 05:00:00,true
+MAD-L0107,b1a8b736-1f54-f39c-6d1a-105ec47ed05e,Microsoft Entra joined,clara.marin@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 02:00:00,true
+MAD-L0108,944258f0-5e6b-e25f-5361-effe3c9529e5,Microsoft Entra joined,alba.mendez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-30 04:00:00,true
+MAD-L0109,e436afc2-d223-b51e-8e93-00fcc817b9b8,Microsoft Entra joined,rosa.ortiz@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 15:00:00,true
+MAD-L0110,d75b8b28-f1a9-f4ac-fc6c-01496a7285dc,Microsoft Entra joined,tomas.mendez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 23:00:00,true
+MAD-L0111,c30c137a-96a1-138c-a788-36439f126f23,Microsoft Entra joined,ines.dominguez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-30 05:00:00,true
+MAD-L0112,8be0c569-bd38-cd5e-0423-393c460b3827,Microsoft Entra joined,miguel.romero@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 06:00:00,true
+MAD-L0113,afdcf8dd-9e7a-03da-43cf-366d01617501,Microsoft Entra joined,paula.vazquez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 11:00:00,true
+MAD-L0114,99347965-a20a-2297-bf08-52ce40fcfca3,Microsoft Entra joined,diego.molina@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 00:00:00,true
+MAD-L0115,bbcf599e-ea53-e939-cac9-f7515785a7f2,Microsoft Entra joined,oscar.marin@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 13:00:00,true
+MAD-L0116,85336f51-755a-9a2d-37d8-fc22f57af139,Microsoft Entra joined,sara.cortes@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 09:00:00,true
+MAD-L0117,c48ca2aa-47cb-7de8-bc47-72a2e218f6f3,Microsoft Entra joined,clara.blanco@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 13:00:00,true
+MAD-L0118,5133d397-f88b-cf08-fc6e-69863be62f77,Microsoft Entra joined,rosa.sanchez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 17:00:00,true
+MAD-L0119,5997252a-15eb-7bbf-8ef4-66e03ad833d1,Microsoft Entra joined,ana.ortiz@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 02:00:00,true
+MAD-L0120,21a0bc54-2f92-3631-ce8c-cce6f60137d6,Microsoft Entra joined,noelia.lozano@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-30 02:00:00,true
+MAD-L0121,abc23cfb-c5ff-0bdb-2325-cde78f6ad62f,Microsoft Entra joined,sergio.prieto@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 12:00:00,true
+MAD-L0122,5e4f15fb-b35e-8cf4-2b24-ddfe37943620,Microsoft Entra joined,diego.castro@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 06:00:00,true
+MAD-L0123,dbd6f054-33fe-6c46-c81e-c2427248f3bc,Microsoft Entra joined,irene.torres@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 00:00:00,true
+MAD-L0124,5ee23a00-946f-8bd6-9268-5097b3479261,Microsoft Entra joined,tomas.blanco@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 02:00:00,true
+MAD-L0125,0dbfdbba-6d7a-e84d-fbbf-0cde434ac83a,Microsoft Entra joined,raul.serrano@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 09:00:00,true
+MAD-L0126,9b0648e2-db89-796d-fab8-bddf0279a597,Microsoft Entra joined,pablo.blanco@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 21:00:00,true
+MAD-L0127,24b73f51-32b6-bf2f-3f1a-748c8b9ae1a8,Microsoft Entra joined,irene.ortiz@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-27 16:00:00,true
+MAD-L0128,015bf1d9-0502-c071-5a0a-e8e912b992da,Microsoft Entra joined,beatriz.molina@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 11:00:00,true
+MAD-L0129,757bc953-3be4-f6e2-6e04-2a4957df9bd6,Microsoft Entra joined,ana.romero@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-29 15:00:00,true
+MAD-L0130,6cfc8c2c-7a5f-a4c0-1c1c-33f65d2932fd,Microsoft Entra joined,ivan.castro@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 15:00:00,true
+MAD-L0131,a75dd4a1-2f85-813e-ec90-1dff777ef6b4,Microsoft Entra joined,alvaro.martin@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 14:00:00,true
+MAD-L0132,0f938507-36ec-1575-75f2-1eca3510bdb8,Microsoft Entra joined,javier.lopez@fabrikam.example,Madrid,Lenovo ThinkPad T14 Gen 4,Corporate,Windows,2026-11-28 16:00:00,true
+MAD-L0133,7c032ae9-64f1-5383-6248-c870015dff23,Microsoft Entra joined,javier.iglesias@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-28 19:00:00,false
+MAD-L0134,cfd6afe1-58b3-5cc5-b5fe-7b002577f2e3,Microsoft Entra joined,marta.vazquez@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-30 07:00:00,true
+MAD-L0135,780c63d3-5978-b2ff-f7cd-9b4af650f4d1,Microsoft Entra joined,luis.torres@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-27 21:00:00,true
+MAD-L0136,b2919833-3391-6ff9-fb0a-cc7248ee8c85,Microsoft Entra joined,jorge.lozano@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-27 18:00:00,true
+MAD-L0137,83e36da1-1e74-7151-6cad-b49426575694,Microsoft Entra joined,hugo.martin@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-27 19:00:00,true
+MAD-L0138,b0b352ae-4a0d-2a09-02e3-5df8f783dc1f,Microsoft Entra joined,tomas.martin@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-28 14:00:00,true
+MAD-L0139,8cbeebd1-0dd3-b168-1095-c03d7056e6eb,Microsoft Entra joined,beatriz.cortes@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-29 03:00:00,true
+MAD-L0140,809d4e6d-bee6-2c49-b9dd-e94956ae43bc,Microsoft Entra joined,tomas.molina@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-27 15:00:00,true
+MAD-L0141,5ea0ee9a-80da-1794-a658-19b8ca7100a9,Microsoft Entra joined,pablo.suarez@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-28 09:00:00,true
+MAD-L0142,842fd43d-9959-7454-0ef8-958891df574a,Microsoft Entra joined,miguel.mendez@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-29 16:00:00,true
+MAD-L0143,5acda1b7-353c-85ae-831f-356c4dceced9,Microsoft Entra joined,adrian.serrano@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-27 19:00:00,true
+MAD-L0144,7c57150e-8948-d69d-8e14-fc8c04e68804,Microsoft Entra joined,jorge.gil@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-28 09:00:00,true
+MAD-L0145,615ebbb0-b555-23e0-087a-c195c97013f1,Microsoft Entra joined,diego.garrido@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-27 12:00:00,true
+MAD-L0146,6c5c6f6b-df38-b448-6e06-9e39a3846598,Microsoft Entra joined,sara.rubio@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-29 23:00:00,true
+MAD-L0147,2f4c2ca1-1d5b-a4f3-53ff-cf323a54e8f2,Microsoft Entra joined,ana.martin@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-29 22:00:00,true
+MAD-L0148,a3c6ee6e-305f-78f6-5de8-e8731f9649ee,Microsoft Entra joined,adrian.castro@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-30 07:00:00,true
+MAD-L0149,dd2d79a4-09a1-b78d-83b8-131f7b6fa980,Microsoft Entra joined,ines.martin@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-30 07:00:00,true
+MAD-L0150,9865efd9-fb98-3b63-a98d-73eefed9f332,Microsoft Entra joined,noelia.mendez@fabrikam.example,Madrid,Microsoft Surface Laptop 5,Corporate,Windows,2026-11-29 02:00:00,true
+MAD-D0001,b98b6ab1-7982-e113-25f0-33429728f071,Microsoft Entra hybrid joined,nuria.castro@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 12:00:00,true
+MAD-D0002,5150fb99-e031-8d8c-9d75-ae0e0aa337d9,Microsoft Entra hybrid joined,alba.medina@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 20:00:00,true
+MAD-D0003,370aa900-0c82-3dd7-a138-58ec41b87a3a,Microsoft Entra hybrid joined,marta.iglesias@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 09:00:00,true
+MAD-D0004,5d6e3a69-6503-1207-b243-0abfce65528c,Microsoft Entra hybrid joined,rosa.garrido@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 12:00:00,true
+MAD-D0005,f8aed880-ebb0-ec56-481a-c9d3c6b1ce99,Microsoft Entra hybrid joined,adrian.torres@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 18:00:00,true
+MAD-D0006,c6800fb7-7d06-92b6-afa3-6afbc43e2aa3,Microsoft Entra hybrid joined,alvaro.serrano@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 05:00:00,true
+MAD-D0007,f4433ac6-63ef-a85b-13e7-78a0aa0a68bb,Microsoft Entra hybrid joined,tomas.lozano@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-30 07:00:00,true
+MAD-D0008,433743f3-8474-4025-0135-849ce6a97016,Microsoft Entra hybrid joined,lucia.cortes@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 17:00:00,true
+MAD-D0009,71f9e6e9-437d-16b8-a6ae-3f3f66992a83,Microsoft Entra hybrid joined,elena.romero@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 23:00:00,true
+MAD-D0010,7132a6ad-09eb-6562-e6f7-a764ec3585a7,Microsoft Entra hybrid joined,elena.lozano@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 16:00:00,true
+MAD-D0011,f1d77b9a-d5b3-5469-f420-957bd7069320,Microsoft Entra hybrid joined,marta.navarro@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 15:00:00,true
+MAD-D0012,5098eddf-4c9e-9996-87fd-f21271fbcd89,Microsoft Entra hybrid joined,alba.romero@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 21:00:00,true
+MAD-D0013,636593e8-8fe4-54a1-0fd4-e4daff493bfc,Microsoft Entra hybrid joined,ruben.navarro@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 05:00:00,true
+MAD-D0014,b035a8fb-780f-00c1-e1e7-4dd985d31d68,Microsoft Entra hybrid joined,miguel.sanchez@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 14:00:00,true
+MAD-D0015,34b9d379-552d-cb43-e88d-c196b3ee9125,Microsoft Entra hybrid joined,oscar.cano@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 00:00:00,true
+MAD-D0016,d03b2eaa-31d5-4c0a-e5dc-597d4b8bcd0b,Microsoft Entra hybrid joined,elena.cortes@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 14:00:00,true
+MAD-D0017,66c7618b-cd6f-0a15-14b3-d0e2f80d5db6,Microsoft Entra hybrid joined,diego.rubio@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 06:00:00,true
+MAD-D0018,9e2e137f-8347-097a-4131-38405c2db0a5,Microsoft Entra hybrid joined,ines.iglesias@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 05:00:00,true
+MAD-D0019,2e26e480-e407-3b1c-b353-933f7ef32e18,Microsoft Entra hybrid joined,miguel.gil@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 15:00:00,true
+MAD-D0020,6ce1b18f-bbbc-cb56-44bb-69c950f216a4,Microsoft Entra hybrid joined,noelia.castro@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 18:00:00,true
+MAD-D0021,751d9b5c-dc00-f9bf-7286-5c7b4bc73715,Microsoft Entra hybrid joined,diego.castro@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 00:00:00,true
+MAD-D0022,5ef9b748-9738-9c09-6f58-029dce45c834,Microsoft Entra hybrid joined,clara.martin@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 00:00:00,true
+MAD-D0023,7a65dc4d-b0ca-32b2-897a-d811ef94574e,Microsoft Entra hybrid joined,nuria.suarez@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 08:00:00,true
+MAD-D0024,600262e8-5fdc-ac52-7439-0674af74d787,Microsoft Entra hybrid joined,ana.torres@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 12:00:00,true
+MAD-D0025,ad690c22-732e-d71c-be4a-b5ffa718af95,Microsoft Entra hybrid joined,ana.romero@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 11:00:00,true
+MAD-D0026,83a456ad-55b0-2084-77e5-7b0ebaaa2153,Microsoft Entra hybrid joined,adrian.castro@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 15:00:00,true
+MAD-D0027,77608da5-5267-5fa6-c0b5-467824e0ac7c,Microsoft Entra hybrid joined,ruben.ramos@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-30 07:00:00,true
+MAD-D0028,0de6569f-69b0-8f32-adb6-b134c53081b5,Microsoft Entra hybrid joined,miguel.martin@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 11:00:00,true
+MAD-D0029,d4b226a1-4225-3032-bbb5-34945bc8e8c1,Microsoft Entra hybrid joined,alvaro.blanco@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 17:00:00,true
+MAD-D0030,ca5342f7-eb11-4b51-ce17-dbd3f7ee126f,Microsoft Entra hybrid joined,sergio.prieto@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 15:00:00,true
+MAD-D0031,9f6d1c3c-cc30-0108-097b-6e2867add5a7,Microsoft Entra hybrid joined,paula.dominguez@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 19:00:00,true
+MAD-D0032,7f606cb7-e608-741a-6da3-ec96af3fad17,Microsoft Entra hybrid joined,diego.rubio@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 03:00:00,true
+MAD-D0033,3ca0ac83-18d3-043b-1fde-4d6b38008c00,Microsoft Entra hybrid joined,nuria.gil@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-30 06:00:00,true
+MAD-D0034,de97521b-0058-cb7e-65f4-58449d9dd4e0,Microsoft Entra hybrid joined,ivan.lopez@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 10:00:00,true
+MAD-D0035,d90095c9-4df3-25b5-b008-03a4564dadec,Microsoft Entra hybrid joined,elena.lozano@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 23:00:00,true
+MAD-D0036,17791a53-08de-dc6a-bcce-8677220bc655,Microsoft Entra hybrid joined,clara.rubio@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 22:00:00,true
+MAD-D0037,a55b9ff7-8e0b-c2d2-4269-7094e6267a97,Microsoft Entra hybrid joined,alvaro.sanz@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 12:00:00,true
+MAD-D0038,db660a26-2090-1aad-e649-ae6016b76410,Microsoft Entra hybrid joined,marta.prieto@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 00:00:00,true
+MAD-D0039,4d6a8956-7657-8508-ddb4-2a9033cca62b,Microsoft Entra hybrid joined,sergio.castro@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 16:00:00,true
+MAD-D0040,d9f77a4f-5615-127e-527f-acd9de31de14,Microsoft Entra hybrid joined,adrian.serrano@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 09:00:00,true
+MAD-D0041,94a0c6a5-0476-45f9-847b-6307a5b0a08e,Microsoft Entra hybrid joined,clara.romero@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 19:00:00,true
+MAD-D0042,5ba15290-7abc-5a00-3e07-69a1dde22753,Microsoft Entra hybrid joined,beatriz.blanco@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 10:00:00,true
+MAD-D0043,e0c07602-bd01-9fef-3e19-7bd1d563adad,Microsoft Entra hybrid joined,irene.cortes@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 23:00:00,true
+MAD-D0044,535aa471-b5bf-ce9d-8f69-5117c49934b4,Microsoft Entra hybrid joined,sara.navarro@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 19:00:00,true
+MAD-D0045,6c3df42c-a685-3c00-6a79-394f2cb87618,Microsoft Entra hybrid joined,alba.garrido@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 13:00:00,true
+MAD-D0046,b3043e52-02ef-c9db-732b-6710e7def3ce,Microsoft Entra hybrid joined,adrian.sanchez@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 16:00:00,true
+MAD-D0047,548861c1-ad11-bb7c-a6ca-1c50ff612b4e,Microsoft Entra hybrid joined,beatriz.sanz@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 23:00:00,true
+MAD-D0048,e138ba1c-09c0-55ac-d258-54986f4b3566,Microsoft Entra hybrid joined,irene.serrano@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 14:00:00,true
+MAD-D0049,8f48da87-7c4b-517c-02c0-92f161652721,Microsoft Entra hybrid joined,lucia.dominguez@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 21:00:00,true
+MAD-D0050,6fbf3521-7fc4-c2a0-919e-3f742004bb0f,Microsoft Entra hybrid joined,alvaro.serrano@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 00:00:00,true
+MAD-D0051,b5b31d93-2d62-d98f-5444-a5123244e6e8,Microsoft Entra hybrid joined,rosa.mendez@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 05:00:00,false
+MAD-D0052,cbb93f31-bafc-4c49-052c-85c662747d70,Microsoft Entra hybrid joined,miguel.torres@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 16:00:00,true
+MAD-D0053,48e029f1-8539-d4a6-9b9d-fbe660ec362c,Microsoft Entra hybrid joined,alba.romero@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 20:00:00,true
+MAD-D0054,b8ed51c8-7ca3-f726-b562-144482c169a0,Microsoft Entra hybrid joined,sergio.garrido@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 09:00:00,true
+MAD-D0055,54f4ee9f-174d-9596-b72a-f2bf455bd1d0,Microsoft Entra hybrid joined,jorge.rubio@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 06:00:00,true
+MAD-D0056,435bf877-6f45-11f2-e89e-038fca173bea,Microsoft Entra hybrid joined,sara.garrido@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 00:00:00,true
+MAD-D0057,c91cbd90-ec35-1bcc-5779-227d2a7dbf49,Microsoft Entra hybrid joined,tomas.rubio@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-30 05:00:00,true
+MAD-D0058,f2669136-6484-e1a2-0032-343fdba24bf9,Microsoft Entra hybrid joined,sergio.gil@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 00:00:00,true
+MAD-D0059,6b18c8bc-daf7-e49c-c449-8d7bf04d791c,Microsoft Entra hybrid joined,miguel.rubio@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 07:00:00,true
+MAD-D0060,db970016-e1ac-2c90-3ad3-8bfd1fa01e11,Microsoft Entra hybrid joined,clara.gil@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-09-28 04:00:00,true
+MAD-D0061,3eaf9229-7a60-11e9-faf8-e617f150d0d2,Microsoft Entra hybrid joined,alba.vazquez@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-30 06:00:00,true
+MAD-D0062,5d81ca4b-508e-d648-28c7-78dd61ec28b4,Microsoft Entra hybrid joined,alvaro.romero@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 19:00:00,true
+MAD-D0063,a59e204c-74fc-52ad-358d-b4b27d9c96cd,Microsoft Entra hybrid joined,clara.cano@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 14:00:00,true
+MAD-D0064,282dd076-5007-0afc-9f29-91b0a3481be7,Microsoft Entra hybrid joined,beatriz.ortiz@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 11:00:00,true
+MAD-D0065,60222718-204f-34a8-0a33-3db6b20cd837,Microsoft Entra hybrid joined,ines.cortes@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 13:00:00,true
+MAD-D0066,3e6a247f-7dbe-6dfe-2f4f-98293b5b7250,Microsoft Entra hybrid joined,tomas.mendez@fabrikam.example,Madrid,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 06:00:00,true
+MAD-W0001,9adb601e-2844-65d0-7f11-a4e977281632,Microsoft Entra hybrid joined,adrian.mendez@fabrikam.example,Madrid,Dell Precision 3660,Corporate,Windows,2026-11-28 12:00:00,true
+MAD-W0002,8528cd23-985d-2e03-9c45-3c58889463b7,Microsoft Entra hybrid joined,marta.lozano@fabrikam.example,Madrid,Dell Precision 3660,Corporate,Windows,2026-11-29 19:00:00,true
+MAD-W0003,469cb5f4-95f6-6be2-1c55-dec28bfa319d,Microsoft Entra hybrid joined,marta.lopez@fabrikam.example,Madrid,Dell Precision 3660,Corporate,Windows,2026-11-29 13:00:00,true
+MAD-W0004,42403a0a-98c9-38a7-b20c-a19e1e81df92,Microsoft Entra hybrid joined,miguel.medina@fabrikam.example,Madrid,Dell Precision 3660,Corporate,Windows,2026-11-28 23:00:00,true
+MAD-W0005,ba2aa234-6185-f54e-6cd3-3b3874199dea,Microsoft Entra hybrid joined,diego.mendez@fabrikam.example,Madrid,Dell Precision 3660,Corporate,Windows,2026-11-27 12:00:00,true
+MAD-W0006,b1aedd66-04f4-9a60-a9c5-56134bf10db9,Microsoft Entra hybrid joined,luis.gil@fabrikam.example,Madrid,Dell Precision 3660,Corporate,Windows,2026-11-29 04:00:00,true
+MAD-W0007,88520560-820e-1f7c-4189-9cd3e59624e6,Microsoft Entra hybrid joined,tomas.vazquez@fabrikam.example,Madrid,Dell Precision 3660,Corporate,Windows,2026-11-28 11:00:00,true
+MAD-W0008,5b24635a-1636-bdfa-d3b6-b51bfb060998,Microsoft Entra hybrid joined,elena.cortes@fabrikam.example,Madrid,Dell Precision 3660,Corporate,Windows,2026-11-27 19:00:00,true
+MAD-W0009,9c09a6cf-85d8-3eb5-9d55-5d30ea32f251,Microsoft Entra hybrid joined,ruben.serrano@fabrikam.example,Madrid,Dell Precision 3660,Corporate,Windows,2026-11-29 14:00:00,true
+MAD-LOAN-01,a08daa67-545b-aa36-dadb-62d8430d5c9f,Microsoft Entra joined,,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 23:00:00,true
+MAD-LOAN-02,0bcf0892-70a1-7552-6c41-502f00315d6e,Microsoft Entra joined,,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 17:00:00,true
+MAD-LOAN-03,b034c0b5-0e4b-1b85-fef8-d1d6e2b5dda7,Microsoft Entra joined,,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-28 16:00:00,true
+MAD-LOAN-04,821642b7-e2ba-6701-98c6-12ba259a6779,Microsoft Entra joined,,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-29 05:00:00,true
+MAD-LOAN-05,38357a2b-7c2a-1847-5271-c2a4ea618e68,Microsoft Entra joined,,Madrid,Dell Latitude 5440,Corporate,Windows,2026-11-27 16:00:00,true
+VLC-L0001,47fc20f9-b4ee-893c-64c9-fbd9a6b1fc95,Microsoft Entra joined,ines.medina@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 22:00:00,true
+VLC-L0002,1e3f9c3b-4fdf-c026-167e-11aa4309cd97,Microsoft Entra joined,jorge.sanz@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 14:00:00,true
+VLC-L0003,a968d048-9b1b-ef50-8359-746530391156,Microsoft Entra joined,luis.serrano@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 20:00:00,true
+VLC-L0004,c659a2e4-184f-b370-bfa9-2ee8b155df1b,Microsoft Entra joined,irene.ortiz@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 17:00:00,true
+VLC-L0005,eeef1b4a-715b-8421-400d-886beee54335,Microsoft Entra joined,alba.lozano@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 14:00:00,true
+VLC-L0006,bd97d223-fa59-f90b-5a7d-bb6e45d16de5,Microsoft Entra joined,diego.molina@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 09:00:00,true
+VLC-L0007,0bfe6d26-c385-1ca1-7de8-a0dfc8b59aa2,Microsoft Entra joined,nuria.lozano@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 22:00:00,true
+VLC-L0008,531b7697-f148-8e05-7f00-0b615cae3b51,Microsoft Entra joined,carmen.garcia@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 13:00:00,true
+VLC-L0009,e1dfc2b9-05a5-abb0-b768-872a07545d89,Microsoft Entra joined,irene.marin@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 11:00:00,true
+VLC-L0010,67bf5e8b-8916-a27a-6393-13f47f675f02,Microsoft Entra joined,oscar.marin@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 13:00:00,true
+VLC-L0011,7ce74227-103e-4621-21bb-45edbc7d9254,Microsoft Entra joined,sara.rubio@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 01:00:00,true
+VLC-L0012,635c8aed-3526-ce5c-468b-76cae74bafbb,Microsoft Entra joined,oscar.cano@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 17:00:00,true
+VLC-L0013,55c49540-eac2-dbeb-08ff-63f94b4d7b90,Microsoft Entra joined,nuria.torres@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 13:00:00,true
+VLC-L0014,a81edb88-5956-09e1-c957-a49db3b9156c,Microsoft Entra joined,adrian.blanco@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 20:00:00,true
+VLC-L0015,bc8a30d1-6a91-4cb9-8e27-ded529fe5609,Microsoft Entra joined,paula.molina@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 13:00:00,true
+VLC-L0016,ca65945a-e7e7-e6dd-0789-86d92657e289,Microsoft Entra joined,elena.sanchez@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 07:00:00,true
+VLC-L0017,2b706577-1998-c4df-0e0b-b69fee51e7de,Microsoft Entra joined,clara.lopez@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 18:00:00,true
+VLC-L0018,2e5b2e4d-a58f-6d59-2461-eabf049babde,Microsoft Entra joined,ivan.prieto@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 07:00:00,true
+VLC-L0019,a3e39254-a3de-35a8-c702-4a8aa6b5fa7a,Microsoft Entra joined,raul.ortiz@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 22:00:00,true
+VLC-L0020,8d668435-06e8-c65c-d5a6-7517f0eba228,Microsoft Entra joined,jorge.martin@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 03:00:00,true
+VLC-L0021,4d20973e-08ab-0bea-878f-bf9c6ff62131,Microsoft Entra joined,oscar.prieto@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-30 02:00:00,true
+VLC-L0022,9f160b8a-4d0f-4f5f-01ce-5c4d011d0348,Microsoft Entra joined,ivan.serrano@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 01:00:00,true
+VLC-L0023,dab8ef2f-ae4d-e8df-9d54-d069878a6370,Microsoft Entra joined,lucia.prieto@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 10:00:00,true
+VLC-L0024,81e3de68-0b06-24b8-166a-f468b17e85a5,Microsoft Entra joined,ines.garcia@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 12:00:00,true
+VLC-L0025,9f176e6d-e668-8d92-18a7-4caadd2eec30,Microsoft Entra joined,tomas.vazquez@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 12:00:00,true
+VLC-L0026,af2d2da3-880a-3cb1-d532-64ab306cf7ba,Microsoft Entra joined,ivan.ortiz@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 23:00:00,true
+VLC-L0027,d07211be-9126-6380-dc64-0aeb665d498a,Microsoft Entra joined,oscar.garcia@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 17:00:00,true
+VLC-L0028,ea2fa16b-857c-ae24-dbe5-6c9227af5180,Microsoft Entra joined,paula.cortes@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 07:00:00,true
+VLC-L0029,50d8e6ea-7428-baaf-cf6f-451d8ed31240,Microsoft Entra joined,carmen.prieto@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-03 02:00:00,true
+VLC-L0030,f6b7789e-e3ba-0dc2-8bdf-aa16a98d16cd,Microsoft Entra joined,beatriz.suarez@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 22:00:00,true
+VLC-L0031,62ada640-b5b3-73bc-fe54-10daf7a7c857,Microsoft Entra joined,clara.ramos@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 20:00:00,true
+VLC-L0032,534bba20-5d45-bcce-9f2e-080775cbadda,Microsoft Entra joined,lucia.suarez@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 22:00:00,true
+VLC-L0033,08253aef-03a1-19be-6c0b-b60d5d8e9e57,Microsoft Entra joined,ruben.prieto@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 19:00:00,true
+VLC-L0034,f88e1517-89ca-348d-afe7-687be40bcccb,Microsoft Entra joined,hugo.castro@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 14:00:00,true
+VLC-L0035,36fd16b9-e233-36f2-ab2d-7511f8266bc7,Microsoft Entra joined,raul.romero@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 23:00:00,true
+VLC-L0036,a4b49206-5c57-d1c4-76a6-e183e638ad31,Microsoft Entra joined,adrian.romero@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 06:00:00,true
+VLC-L0037,d95ab2a9-db8f-9c8e-32ac-cf94cba0a9fc,Microsoft Entra joined,carmen.garrido@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-30 00:00:00,true
+VLC-L0038,fcc4abf0-1df9-1518-4aea-97a0e6439d92,Microsoft Entra joined,elena.rubio@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 09:00:00,true
+VLC-L0039,1ef6a98d-bce2-d5ff-3b4c-29b8a00bb8bc,Microsoft Entra joined,noelia.marin@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 03:00:00,true
+VLC-L0040,3afbc80e-ac48-403e-2d9f-7f0e13f02a12,Microsoft Entra joined,marta.serrano@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 21:00:00,true
+VLC-L0041,cc3ef338-51bb-bda4-cafc-2c9e5a903eb4,Microsoft Entra joined,javier.cortes@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 15:00:00,true
+VLC-L0042,e6a9e47d-29ca-1769-4d2e-c66356f25f1c,Microsoft Entra joined,ruben.garcia@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 20:00:00,true
+VLC-L0043,8c0346e2-56a7-2e5a-70e9-177500822da1,Microsoft Entra joined,clara.cano@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 19:00:00,true
+VLC-L0044,299ad907-b07e-f6e7-ebca-274138f63c0a,Microsoft Entra joined,tomas.blanco@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 20:00:00,false
+VLC-L0045,6d1f3eb9-49a7-1f81-9d25-35aa911c4360,Microsoft Entra joined,adrian.cortes@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 07:00:00,true
+VLC-L0046,f06d4195-6bcb-6fd3-4250-9a2388990fa6,Microsoft Entra joined,ruben.vazquez@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-27 18:00:00,true
+VLC-L0047,f591fa55-eec0-aab8-c973-97f4f6179904,Microsoft Entra joined,carmen.navarro@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 17:00:00,true
+VLC-L0048,675be734-a341-6453-9e8c-63fdc59180c0,Microsoft Entra joined,marta.castro@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 18:00:00,true
+VLC-L0049,333defa4-71d7-c99f-552b-ff87933e8310,Microsoft Entra joined,carmen.cortes@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-29 16:00:00,true
+VLC-L0050,e2364686-db01-a72d-0f5c-f4dcddd673d4,Microsoft Entra joined,jorge.prieto@fabrikam.example,Valencia,Dell Latitude 5440,Corporate,Windows,2026-11-28 07:00:00,true
+VLC-D0001,741ed397-2031-0797-89f7-c8041bc1a0d3,Microsoft Entra hybrid joined,nuria.torres@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 13:00:00,true
+VLC-D0002,715d97a9-03fa-6c0d-f294-bf1028066c39,Microsoft Entra hybrid joined,elena.marin@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 23:00:00,true
+VLC-D0003,cae17965-2311-40d1-f40d-9cc77827e43c,Microsoft Entra hybrid joined,pablo.castro@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-30 00:00:00,true
+VLC-D0004,8911c50c-5da3-c2fe-12ca-4a851f525f4e,Microsoft Entra hybrid joined,hugo.medina@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 15:00:00,true
+VLC-D0005,ee0ad044-ec0a-67a1-b6a4-a5598785d3cf,Microsoft Entra hybrid joined,rosa.ortiz@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 09:00:00,true
+VLC-D0006,04ac13ea-2b63-4250-3088-9f82b5844f38,Microsoft Entra hybrid joined,beatriz.iglesias@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-29 15:00:00,true
+VLC-D0007,1bf6315d-01d9-6631-59b4-74c394d66ded,Microsoft Entra hybrid joined,jorge.prieto@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 07:00:00,true
+VLC-D0008,4b0570db-f5ee-d45b-cc33-e7178943bedd,Microsoft Entra hybrid joined,hugo.suarez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 23:00:00,true
+VLC-D0009,37e14d0a-2c70-47b0-0883-d247b4d090c4,Microsoft Entra hybrid joined,hugo.lopez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-30 02:00:00,true
+VLC-D0010,aa2f1da7-ad8d-4dbe-4fa1-2561895821fb,Microsoft Entra hybrid joined,beatriz.navarro@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 18:00:00,true
+VLC-D0011,6eb8302f-9b70-fb2f-2549-cf69a1a75c97,Microsoft Entra hybrid joined,irene.molina@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 15:00:00,true
+VLC-D0012,e0f55b74-9091-46b3-e878-b42ae9100819,Microsoft Entra hybrid joined,ana.mendez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 23:00:00,true
+VLC-D0013,b7870ca8-a4f4-1a32-e56a-9b686438d560,Microsoft Entra hybrid joined,luis.lopez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-29 23:00:00,true
+VLC-D0014,34507063-1cb2-a50e-e9e9-ba3d6e6c1020,Microsoft Entra hybrid joined,marta.iglesias@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 01:00:00,true
+VLC-D0015,229954e3-c80b-2565-a7fa-6f10371ad16c,Microsoft Entra hybrid joined,diego.ortiz@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 02:00:00,true
+VLC-D0016,d65aedfd-ef86-f2f4-54c4-9ee32dd77c78,Microsoft Entra hybrid joined,diego.martin@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 13:00:00,true
+VLC-D0017,8185e477-a79d-8c4a-a195-97bd1af37698,Microsoft Entra hybrid joined,beatriz.lozano@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-29 15:00:00,true
+VLC-D0018,c1c09c67-1790-8b44-543d-5c3e5b1d5824,Microsoft Entra hybrid joined,sara.vazquez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 04:00:00,true
+VLC-D0019,e6208a5e-0880-d596-f073-a13f9c222cf9,Microsoft Entra hybrid joined,paula.lozano@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 23:00:00,true
+VLC-D0020,0e60a701-0fb2-5b17-9051-334a9a65dd9d,Microsoft Entra hybrid joined,rosa.romero@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 09:00:00,true
+VLC-D0021,ce72c347-7736-dcb4-0c96-0e70c3fc6dfa,Microsoft Entra hybrid joined,raul.medina@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 04:00:00,true
+VLC-D0022,791f2877-5e2b-6bce-a567-5fa2e33d25f8,Microsoft Entra hybrid joined,tomas.lozano@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 07:00:00,true
+VLC-D0023,5e2590ef-ba8b-ced2-6edc-89ebb96bc085,Microsoft Entra hybrid joined,ines.suarez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 22:00:00,true
+VLC-D0024,d22875f8-18eb-aee0-3af8-8daaba8be74f,Microsoft Entra hybrid joined,elena.suarez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-29 05:00:00,true
+VLC-D0025,78297701-18eb-154b-3981-75604b923020,Microsoft Entra hybrid joined,elena.iglesias@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 12:00:00,true
+VLC-D0026,6594ae4e-ef2b-df08-e433-51b60e4d8c18,Microsoft Entra hybrid joined,diego.cortes@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 15:00:00,true
+VLC-D0027,f885ca66-947a-0c3a-0ccf-46ab7b518268,Microsoft Entra hybrid joined,alvaro.ramos@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-29 03:00:00,true
+VLC-D0028,c00a3cca-7d65-c7a0-bae2-eaf8f0ce870a,Microsoft Entra hybrid joined,carmen.sanz@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-29 12:00:00,true
+VLC-D0029,799aa566-f586-869f-3a77-e6c9044d2db6,Microsoft Entra hybrid joined,clara.garcia@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 18:00:00,true
+VLC-D0030,08d9c5ab-c745-a333-a219-22c31b4cfca2,Microsoft Entra hybrid joined,adrian.lopez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 06:00:00,true
+VLC-D0031,1b260bde-7e28-8a59-10c9-3af7274c2590,Microsoft Entra hybrid joined,paula.ortiz@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 14:00:00,true
+VLC-D0032,52c4ed0a-12d3-ddc1-83e5-b645871e10c0,Microsoft Entra hybrid joined,ana.prieto@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-29 14:00:00,true
+VLC-D0033,4afb9168-68d9-12a7-b197-5f8b38152617,Microsoft Entra hybrid joined,jorge.castro@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 19:00:00,true
+VLC-D0034,ab1333ff-61e5-5d57-8662-a4ff19d5c579,Microsoft Entra hybrid joined,ivan.torres@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-29 02:00:00,true
+VLC-D0035,81b971ef-738d-3e91-9d33-b5d2bf277089,Microsoft Entra hybrid joined,lucia.prieto@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 13:00:00,true
+VLC-D0036,763011c8-7a9e-8915-3093-4cdccc61c6fb,Microsoft Entra hybrid joined,raul.lozano@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 18:00:00,true
+VLC-D0037,bad88ee1-92d9-ef16-a4e0-f9adc2c912cd,Microsoft Entra hybrid joined,irene.serrano@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 21:00:00,true
+VLC-D0038,21c2eb88-ac19-8fff-ee62-93197f91390f,Microsoft Entra hybrid joined,javier.sanz@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-30 01:00:00,true
+VLC-D0039,d1c31b3e-0449-5b30-3cde-643ed82f7554,Microsoft Entra hybrid joined,miguel.mendez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 13:00:00,true
+VLC-D0040,18253f7e-9521-b5de-8ceb-9c0d2d6755f3,Microsoft Entra hybrid joined,diego.sanchez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 12:00:00,true
+VLC-D0041,a8ac0449-126a-2b28-3eb7-ac83b5b9f3ec,Microsoft Entra hybrid joined,javier.serrano@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-29 19:00:00,true
+VLC-D0042,ae2171c4-4fad-d834-dcf8-92f9e9f8a024,Microsoft Entra hybrid joined,elena.medina@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 21:00:00,true
+VLC-D0043,5372d5f9-d310-5771-e604-5f5481e015e3,Microsoft Entra hybrid joined,javier.blanco@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-27 12:00:00,true
+VLC-D0044,482e0798-7d36-0d82-38f8-a3a9fb19cfd9,Microsoft Entra hybrid joined,alvaro.marin@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 02:00:00,true
+VLC-D0045,449e478d-1e49-ca10-e0ff-f582ae16f4cc,Microsoft Entra hybrid joined,tomas.sanchez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 10:00:00,true
+VLC-D0046,152cb126-8c90-2027-f6b0-2c8254a4d100,Microsoft Entra hybrid joined,pablo.castro@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-29 08:00:00,true
+VLC-D0047,3ca8d4ac-7b8e-a612-3ec3-2881268bf337,Microsoft Entra hybrid joined,alvaro.serrano@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 22:00:00,true
+VLC-D0048,2213e257-b9ff-632d-e27d-21ae12bd9d68,Microsoft Entra hybrid joined,beatriz.vazquez@fabrikam.example,Valencia,Dell OptiPlex 7010,Corporate,Windows,2026-11-28 09:00:00,true
+VLC-D0049,e1c3abbf-9b7a-df46-a2b6-5a61e772361d,Microsoft Entra hybrid joined,adrian.martin@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 08:00:00,true
+VLC-D0050,a0f15bee-a4ae-0181-2508-7024dc105f28,Microsoft Entra hybrid joined,lucia.martin@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 09:00:00,true
+VLC-D0051,8a9bb871-e817-3aa5-ed19-45380802d2c0,Microsoft Entra hybrid joined,pablo.cortes@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 18:00:00,true
+VLC-D0052,87b47ee2-194a-30d5-6fe2-e3a407953ed5,Microsoft Entra hybrid joined,lucia.martin@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 07:00:00,true
+VLC-D0053,c9491d04-6291-a146-7c90-9a8839ba6d1b,Microsoft Entra hybrid joined,alvaro.iglesias@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 12:00:00,true
+VLC-D0054,03ff8b12-cf5c-ee35-78e2-8ebe068f3e95,Microsoft Entra hybrid joined,carmen.serrano@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 13:00:00,true
+VLC-D0055,ec2d5859-2602-ebe0-7318-ea3e67e6d939,Microsoft Entra hybrid joined,ivan.garcia@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-30 00:00:00,true
+VLC-D0056,f056dfab-6399-7b43-e9d9-2bce57024a85,Microsoft Entra hybrid joined,alba.prieto@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-30 07:00:00,true
+VLC-D0057,1b12cd89-43c2-a113-e443-848662f9802e,Microsoft Entra hybrid joined,elena.marin@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 05:00:00,true
+VLC-D0058,0be7051b-a4c1-2b80-be70-2c6970bf2907,Microsoft Entra hybrid joined,paula.garrido@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 20:00:00,true
+VLC-D0059,cd83d07b-e3b4-592f-5079-56985d390eb4,Microsoft Entra hybrid joined,pablo.lozano@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 19:00:00,true
+VLC-D0060,0e3a11a3-b239-56f3-d3b1-6662f0d28125,Microsoft Entra hybrid joined,elena.serrano@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 11:00:00,true
+VLC-D0061,ead1c155-409d-f275-a5fd-81659722a6e6,Microsoft Entra hybrid joined,ruben.blanco@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-13 07:00:00,true
+VLC-D0062,db6f9037-4f0c-5603-9b19-44508eace499,Microsoft Entra hybrid joined,hugo.cano@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 18:00:00,true
+VLC-D0063,36daf480-47bf-4eb9-b2c7-e85dc6774c19,Microsoft Entra hybrid joined,ruben.torres@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 13:00:00,true
+VLC-D0064,75ddf77e-db72-501a-5ae9-96426ec612e7,Microsoft Entra hybrid joined,hugo.medina@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 13:00:00,true
+VLC-D0065,e21a21ec-e9f8-2cd2-b390-72ab3c5d8670,Microsoft Entra hybrid joined,paula.marin@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 08:00:00,true
+VLC-D0066,d94ecf6d-140d-5406-9d6d-4ebbbb89fa7f,Microsoft Entra hybrid joined,ivan.torres@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-29 06:00:00,true
+VLC-D0067,e1b6b3a7-8654-95ab-bf3b-590dfdc28b55,Microsoft Entra hybrid joined,alvaro.torres@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 16:00:00,true
+VLC-D0068,93be1c4e-2fae-0379-6028-2898298d7541,Microsoft Entra hybrid joined,adrian.molina@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-27 13:00:00,true
+VLC-D0069,5d86ebc8-096a-a3bc-65ad-e66f69fa2c4d,Microsoft Entra hybrid joined,luis.medina@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 23:00:00,true
+VLC-D0070,ff0374cb-8381-6123-0f32-c28f05bf3aeb,Microsoft Entra hybrid joined,ines.dominguez@fabrikam.example,Valencia,HP EliteDesk 800 G6,Corporate,Windows,2026-11-28 17:00:00,true
+OPO-L0001,d04411a8-7c45-6605-f8b2-cbe16783c351,Microsoft Entra joined,alvaro.garrido@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-29 13:00:00,true
+OPO-L0002,ad6cd553-3992-ffbb-3f93-355d510fda48,Microsoft Entra joined,adrian.iglesias@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-29 08:00:00,true
+OPO-L0003,9d70b9b0-5bb7-2252-1a63-36b17f91690c,Microsoft Entra joined,sara.mendez@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-29 23:00:00,true
+OPO-L0004,6e014994-36f9-dd36-2d39-a5a28d125cde,Microsoft Entra joined,adrian.mendez@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-28 04:00:00,true
+OPO-L0005,16d29b6c-7684-82fa-e0fd-1d9f4a1f57da,Microsoft Entra joined,oscar.medina@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-28 22:00:00,true
+OPO-L0006,c6414536-baed-cb4b-3e6a-632cacdca6f9,Microsoft Entra joined,ivan.serrano@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-30 01:00:00,true
+OPO-L0007,c23a5ba2-3220-8aa5-44e0-a85d538d17f1,Microsoft Entra joined,oscar.romero@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-27 22:00:00,true
+OPO-L0008,a299ed81-b10b-52aa-4b1a-855bd94acefb,Microsoft Entra joined,ana.gil@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-27 22:00:00,true
+OPO-L0009,b09eeedc-e963-0b3f-0df2-1a0e0975bc11,Microsoft Entra joined,beatriz.romero@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-27 15:00:00,true
+OPO-L0010,ff45019f-134f-92f3-1b81-9e3e574f0567,Microsoft Entra joined,nuria.torres@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-28 20:00:00,true
+OPO-L0011,98b6ef16-9729-8d3b-2592-5d6108750ce0,Microsoft Entra joined,nuria.torres@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-29 13:00:00,true
+OPO-L0012,3852d13d-4342-e2a3-cbc9-dfafea146692,Microsoft Entra joined,ines.medina@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-29 08:00:00,true
+OPO-L0013,44fe1b76-a123-0ba6-3c4f-885c8fbf345e,Microsoft Entra joined,noelia.vazquez@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-28 12:00:00,true
+OPO-L0014,48d7a160-c5e5-9eb4-2df0-4b1b84543a4e,Microsoft Entra joined,ivan.castro@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-27 18:00:00,true
+OPO-L0015,bd281e8d-7e9c-514a-b69d-723e549b74f4,Microsoft Entra joined,ivan.gil@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-10-26 07:00:00,true
+OPO-L0016,38c62d2a-3a92-1d32-dab4-704d5f3c5b53,Microsoft Entra joined,javier.prieto@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-30 01:00:00,true
+OPO-L0017,dbabe7d3-941b-4065-d29d-e0ba112fa02c,Microsoft Entra joined,sara.garcia@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-29 06:00:00,true
+OPO-L0018,3e637e08-a578-7cc6-a987-b7a6a5c9d899,Microsoft Entra joined,adrian.serrano@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-29 09:00:00,true
+OPO-L0019,755d03a2-8f6b-e85a-6abb-c35eb7cca12b,Microsoft Entra joined,adrian.torres@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-29 01:00:00,true
+OPO-L0020,68521723-31e9-fd21-5e69-e24c16e09f54,Microsoft Entra joined,oscar.torres@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-30 05:00:00,true
+OPO-L0021,ed645126-a1f5-16da-d107-63bd54f35905,Microsoft Entra joined,rosa.sanchez@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-27 22:00:00,true
+OPO-L0022,0806d940-76f0-e0c4-1eb3-dbb827080d2c,Microsoft Entra joined,sergio.medina@fabrikam.example,Porto,Dell Latitude 5440,Corporate,Windows,2026-11-28 14:00:00,true
+OPO-D0001,03366cab-6e5b-aac9-80a4-46cbd1b2c843,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-27 18:00:00,true
+OPO-D0002,8841a0de-b29d-9a0a-2983-d51642175318,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 05:00:00,true
+OPO-D0003,4e9dfd2f-3029-ff92-1005-d193d9e2e6cf,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 13:00:00,false
+OPO-D0004,90983511-fd2a-ce55-f00c-2dfe255b2def,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-30 05:00:00,true
+OPO-D0005,9c0fbae0-782e-f7a9-4abf-e0e1ecd45914,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 00:00:00,true
+OPO-D0006,69cfd2e2-1b88-eeee-ff6a-9d50d66fec55,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 15:00:00,true
+OPO-D0007,3fced316-f77a-7677-44f5-ba74874cef6e,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 04:00:00,true
+OPO-D0008,8319a17b-5b46-8942-2b40-a5cfd85fa9ac,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-08 00:00:00,true
+OPO-D0009,9a94f1b5-47d6-ce0d-1e12-5b60de152f86,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 16:00:00,true
+OPO-D0010,55ac5e5f-4c11-122b-dc6c-219b9bab06d8,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-27 14:00:00,true
+OPO-D0011,6e695448-7896-fde9-3efd-6c7d669dc2ef,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 14:00:00,true
+OPO-D0012,3982f3fc-eb71-71e3-581d-a49ec282ef97,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 08:00:00,true
+OPO-D0013,7f6fdb25-b387-f5b8-dace-ea6627da7910,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 17:00:00,true
+OPO-D0014,e7a5ac43-8f08-e599-9058-234bdbfcd825,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 23:00:00,true
+OPO-D0015,2bd07d7f-6c88-7183-5fd6-2fe161ceeb65,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 23:00:00,true
+OPO-D0016,742d78d8-fbaf-eeaf-8169-877a6063a0cf,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 00:00:00,true
+OPO-D0017,3b7fcd23-8807-16ad-0f69-3f85f90392b7,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 18:00:00,true
+OPO-D0018,219ef4d4-8c51-cb19-a15b-16638291165f,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-30 02:00:00,true
+OPO-D0019,1658ddb0-48c0-8fef-abf6-1a565e575db5,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 09:00:00,true
+OPO-D0020,cd79de80-8dc1-ceb2-ab14-b7461629565f,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-30 06:00:00,true
+OPO-D0021,de2e3277-951c-d8bf-4a57-d141de42b4f0,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 07:00:00,true
+OPO-D0022,260f048c-de7f-9578-df06-4fd96ccfffa7,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 14:00:00,true
+OPO-D0023,8cd75b61-f20c-14eb-0018-1d793198984d,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 18:00:00,true
+OPO-D0024,aace9a1c-343e-539f-1c09-eeb6046b6976,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 07:00:00,true
+OPO-D0025,f2990c9e-ecd5-d674-bc50-f971d94bcd37,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-30 05:00:00,true
+OPO-D0026,6eb7d1ad-86b6-2649-cfe6-f3c543e767df,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 00:00:00,true
+OPO-D0027,eb4eafbb-c0a0-28b9-44ec-5c7774b1db48,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-30 07:00:00,false
+OPO-D0028,e81edc07-2dee-dcc3-4ed2-d77788e07ab0,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-27 12:00:00,true
+OPO-D0029,de617a87-7ad6-d3d2-6223-068b97b6f11f,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-30 05:00:00,true
+OPO-D0030,2a1fa507-b843-ff48-7c63-84d6fe3bbf62,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 20:00:00,true
+OPO-D0031,8f0e1819-5a4d-c986-0fda-24013903f632,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-30 07:00:00,true
+OPO-D0032,0f712064-baee-a035-c852-64034c1359de,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 20:00:00,true
+OPO-D0033,e7feebb0-2ecd-1b65-b827-5074d178d98a,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-27 11:00:00,true
+OPO-D0034,768bf954-b955-d5d4-38b2-985b564f3d75,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-29 01:00:00,true
+OPO-D0035,359c455f-5d64-4a63-120d-b17d0b791313,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 02:00:00,false
+OPO-D0036,57525b10-a77d-626d-2315-f89baf936e5e,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 21:00:00,true
+OPO-D0037,531e35ed-5733-a687-7a94-c86afb4b5f86,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-30 08:00:00,true
+OPO-D0038,58822d18-f02f-820f-edfc-2135f9a525e3,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-27 19:00:00,true
+OPO-D0039,6d8c68cb-647c-94b6-31d1-d291c6599fb3,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-27 16:00:00,true
+OPO-D0040,2cc7a000-5242-0950-a519-b98d009d7e27,Microsoft Entra hybrid joined,,Porto,HP ProDesk 400 G7,Corporate,Windows,2026-11-28 17:00:00,true
+BYOD-01,0a71347b-63e1-1fff-d43d-240a917b896a,Microsoft Entra joined,paula.cortes@fabrikam.example,Madrid,Personal laptop,Personal,Windows,2026-11-26 09:00:00,
+BYOD-02,9e06ac69-323f-7037-e10b-68b5625c3fcd,Microsoft Entra joined,ines.castro@fabrikam.example,Madrid,Personal laptop,Personal,Windows,2026-11-27 09:00:00,
+BYOD-03,cb0a433a-ee46-d0c6-95e0-489c7be4ed81,Microsoft Entra joined,pablo.prieto@fabrikam.example,Madrid,Personal laptop,Personal,Windows,2026-11-29 09:00:00,
+BYOD-04,7601e2df-41d6-3b54-34cb-571f428b245c,Microsoft Entra joined,clara.lozano@fabrikam.example,Madrid,Personal laptop,Personal,Windows,2026-11-27 09:00:00,
+BYOD-05,be671f2e-758c-e1a7-e322-538df0b53cf7,Microsoft Entra joined,noelia.sanchez@fabrikam.example,Madrid,Personal laptop,Personal,Windows,2026-11-28 09:00:00,
+BYOD-06,8e1568b9-9f7c-ab95-df6a-96044c7590ea,Microsoft Entra joined,sergio.prieto@fabrikam.example,Madrid,Personal laptop,Personal,Windows,2026-11-29 09:00:00,

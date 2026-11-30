@@ -1,0 +1,65 @@
+Time,KeyId,Device,Actor,Ticket,Reason
+2026-11-01 08:24:00,723cd39c-679b-8df4-fb4f-b1119951e71d,VLC-D0011,pedro.alonso@fabrikam.example,INC-48399,Recovery screen after a BIOS reset
+2026-11-01 09:02:00,8500d6e6-9a4f-3014-696c-aefd79913306,MAD-L0033,ana.ruiz@fabrikam.example,INC-48210,Recovery screen after a firmware update
+2026-11-03 14:23:00,6b53ad05-87f7-28f1-9361-11113c1698a6,MAD-L0047,marcos.vela@fabrikam.example,INC-48217,Motherboard replaced
+2026-11-04 09:00:00,2947d188-daef-42c7-5813-eb079cf183b4,VLC-L0031,marcos.vela@fabrikam.example,INC-48357,Recovery screen when docked
+2026-11-04 09:01:00,02228756-8a98-d889-f142-0af7b1f1885f,VLC-D0016,ana.ruiz@fabrikam.example,INC-48434,Recovery screen after a BIOS reset
+2026-11-04 12:42:00,5205b6c0-ecc7-d409-2e36-6c58e14ca3c8,MAD-D0018,marcos.vela@fabrikam.example,INC-48406,Disk moved to a new PC
+2026-11-05 09:09:00,9ce2699e-2adb-8b91-2450-c2cdd8391e37,VLC-D0036,pedro.alonso@fabrikam.example,INC-48441,Disk moved to a new PC
+2026-11-05 11:57:00,9714b3aa-ba67-8299-af98-4d389c91bb63,VLC-L0019,marcos.vela@fabrikam.example,INC-48224,Motherboard replaced
+2026-11-07 09:29:00,f47d7eb9-a6ce-e2d5-3ced-ee22f5df8e5b,VLC-L0017,ana.ruiz@fabrikam.example,INC-48231,Motherboard replaced
+2026-11-07 11:26:00,1a9ad7f1-efd2-a27c-0a11-8a4babd30ef0,MAD-D0034,pedro.alonso@fabrikam.example,INC-48420,Disk moved to a new PC
+2026-11-09 10:00:00,b1cbb4dc-0408-4ced-766b-ae017d667b2f,VLC-L0031,ana.ruiz@fabrikam.example,INC-48364,Recovery screen when docked
+2026-11-09 12:33:00,f4d159a1-4b25-33c7-b654-946d288c1339,VLC-D0004,teresa.gomez@fabrikam.example,INC-48413,Recovery screen after a BIOS reset
+2026-11-10 08:01:00,0711e08f-1fba-69ad-da7a-6c27dc95fcef,MAD-L0051,ana.ruiz@fabrikam.example,INC-48238,Recovery screen after a dock change
+2026-11-12 09:48:00,c64246da-3712-76e6-7e5a-2979504db6e9,MAD-L0110,marcos.vela@fabrikam.example,INC-48336,Recovery screen after the BIOS update
+2026-11-12 10:25:00,76355cb3-c192-ea69-d642-36ea8b0e8f18,MAD-L0115,marcos.vela@fabrikam.example,INC-48294,Recovery screen after the BIOS update
+2026-11-12 12:48:00,eece1da6-55a4-e9e9-6628-2da4f01fa8f7,MAD-L0043,ana.ruiz@fabrikam.example,INC-48245,Recovery screen after a dock change
+2026-11-13 15:32:00,b50f2e65-dae3-967a-2661-f1b97e81f55f,MAD-L0130,pedro.alonso@fabrikam.example,INC-48343,Recovery screen after the BIOS update
+2026-11-13 16:31:00,052167af-a46e-ccd5-cafe-3601e282a222,MAD-L0132,pedro.alonso@fabrikam.example,INC-48308,Recovery screen after the BIOS update
+2026-11-13 16:38:00,75bd58e0-bfe0-1956-2fa2-7c8db27c02b4,VLC-D0027,marcos.vela@fabrikam.example,INC-48462,Recovery screen after a BIOS reset
+2026-11-14 09:47:00,63f1f9ff-46cc-0eba-8249-582979b02c10,MAD-L0131,teresa.gomez@fabrikam.example,INC-48322,Recovery screen after the BIOS update
+2026-11-14 10:01:00,3ede9ed2-7e5e-ec41-28bc-727438f3685b,OPO-L0007,pedro.alonso@fabrikam.example,INC-48252,Motherboard replaced
+2026-11-14 11:00:00,bddcd1d1-5207-0f46-4752-92c0e5465cfb,VLC-L0031,ana.ruiz@fabrikam.example,INC-48371,Recovery screen when docked
+2026-11-14 11:25:00,9c32d8ed-5eb7-9cde-f512-f26e73867e15,MAD-L0115,marcos.vela@fabrikam.example,INC-48301,Asked again after a restart
+2026-11-14 14:52:00,bc67bf33-787a-6eee-7293-d607c7f723d8,MAD-L0075,marcos.vela@fabrikam.example,INC-48350,Recovery screen after the BIOS update
+2026-11-14 15:50:00,6fa59cc2-710d-4464-6db0-02c13869ca48,MAD-L0150,marcos.vela@fabrikam.example,,
+2026-11-15 11:04:00,21b0e482-f41b-296f-7293-37b6b89a70ce,MAD-L0107,pedro.alonso@fabrikam.example,INC-48329,Recovery screen after the BIOS update
+2026-11-15 15:36:00,b6f640db-1430-3421-19e9-07ae80ca87f0,MAD-D0008,teresa.gomez@fabrikam.example,INC-48427,Recovery screen after a BIOS reset
+2026-11-15 17:31:00,31d62ddc-4dcc-6f9c-87bb-885a3c24245c,MAD-L0132,pedro.alonso@fabrikam.example,INC-48315,Asked again after a restart
+2026-11-17 10:42:00,cdd3af9b-c14e-5611-acda-68acff9f0978,MAD-D0055,teresa.gomez@fabrikam.example,INC-48455,Recovery screen after a BIOS reset
+2026-11-17 12:18:00,109fe8a7-dcb2-f025-f919-d4d34231b2f1,MAD-L0149,marcos.vela@fabrikam.example,INC-48259,Recovery screen after a dock change
+2026-11-19 11:20:00,fdbdc644-9652-f6f6-adf8-4f824f71eacd,MAD-D0014,ana.ruiz@fabrikam.example,INC-48448,Recovery screen after a BIOS reset
+2026-11-19 12:00:00,e4e956fe-7181-54df-191c-a0e19808d773,VLC-L0031,marcos.vela@fabrikam.example,INC-48378,Recovery screen when docked
+2026-11-19 12:55:00,0a71a33c-39f5-54a9-f7c5-60c15099973b,MAD-L0024,pedro.alonso@fabrikam.example,INC-48266,Recovery screen after a firmware update
+2026-11-20 12:50:00,5f5449d8-0844-15a0-b87b-20d4f6f0c2f4,MAD-D0056,ana.ruiz@fabrikam.example,INC-48392,Disk moved to a new PC
+2026-11-20 15:02:00,44b00062-f77a-c6e9-f83b-279da929e386,MAD-L0020,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:06:00,685c491d-5e76-e6ee-6df9-afb4985973be,MAD-L0146,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:10:00,7764abeb-8d8d-565a-7a58-e27d19d58ed2,MAD-L0044,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:12:00,46509674-e979-0686-a398-17f48d52632a,MAD-L0060,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:15:00,17be7f10-46c2-4c4c-4021-6e51a432946f,MAD-L0008,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:19:00,b484b7b4-3b4f-aa3b-fc10-3ca130b900e3,MAD-L0059,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:21:00,2587e123-076d-5b00-e482-236a628da1d3,MAD-L0026,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:23:00,735130d8-24b2-d045-df6e-acdaaedf2c2d,MAD-L0038,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:26:00,9d987102-299d-b41c-7f98-5f817fec253b,MAD-L0142,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:30:00,7196aeef-a9f2-5c11-b360-0a8fc29f6d42,MAD-L0006,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:33:00,6b1d7b1a-06e6-7f54-120d-6ebf9b1a6af3,MAD-L0025,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:37:00,66c131af-0932-774e-7f07-60025fced95d,MAD-L0017,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:39:00,92286d2c-5cd4-9271-3296-b00cea990b73,MAD-L0054,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:41:00,dfc2f71a-8788-5978-2c39-8f0b12eea0c4,MAD-L0032,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:44:00,d8b5239f-b6ee-b098-06bb-3132d9c92c94,MAD-L0041,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:47:00,70310f68-0041-48e8-70de-a317dfe3706c,MAD-L0016,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:50:00,2921de3f-0c9d-f7f4-ce79-fe069e04bef3,MAD-L0036,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:55:00,8d5dea55-1460-36dc-fb89-b6fd53b93aa7,MAD-L0147,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:58:00,5ac689ee-0679-c7dd-759b-1161296df83b,MAD-L0143,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 15:59:00,41be0e33-f355-f0c7-4d2e-9b43d16a64a8,MAD-L0005,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 16:03:00,aeb8aade-2f91-74bd-0810-c2ab704466cf,MAD-L0138,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 16:06:00,d496b25d-84b8-b7b3-1ee4-119a3bdd38ec,MAD-L0029,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 16:09:00,7986e56b-e43c-947c-eb5c-3e9bc6f2de64,MAD-L0134,adm.jlopez@fabrikam.example,CHG-20114,Key export for the asset audit
+2026-11-20 17:00:00,1426fa64-2725-e950-62b8-587bef4ed7ab,VLC-L0040,carlos.ferrer@fabrikam.example,,
+2026-11-21 15:11:00,f90273bd-902c-6d04-79b6-7f468800581d,MAD-L0048,teresa.gomez@fabrikam.example,INC-48273,Recovery screen after a dock change
+2026-11-23 19:24:00,8e0738ac-6e47-b50c-a1a8-c3dfb18589b7,VLC-L0032,marcos.vela@fabrikam.example,,
+2026-11-24 10:24:00,44c1c2e3-3207-a5cd-e2ae-8bf6365ebc5c,MAD-L0019,marcos.vela@fabrikam.example,INC-48280,Recovery screen after a dock change
+2026-11-24 13:00:00,2aab524e-514b-3eac-8e15-65a31b165da3,VLC-L0031,ana.ruiz@fabrikam.example,INC-48385,Recovery screen when docked
+2026-11-26 11:04:00,1bfd05f4-9f1c-7f79-0dff-4d231e5cef5f,MAD-L0145,marcos.vela@fabrikam.example,,
+2026-11-26 12:57:00,8bd4bbed-382a-afeb-09f5-fc32e866e566,MAD-L0023,teresa.gomez@fabrikam.example,INC-48287,Motherboard replaced
